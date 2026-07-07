@@ -17,3 +17,9 @@ mta_archives/
 
 # @cap-js/cds-typer
 @cds-models
+
+# travel-expense-app
+db/travel.sqlite
+node_modules/
+*.db
+EOF
